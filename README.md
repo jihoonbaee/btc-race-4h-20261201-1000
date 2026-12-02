@@ -1,6 +1,8 @@
 # BTC Race 4h — cbBTC/USDC strategy
 
-![Competition](https://make.fun/badge/btc-race-4h-20261201-1000.svg) ![Rank](https://make.fun/badge/btc-race-4h-20261201-1000/jihoonbaee/btc-race-4h-20261201-1000/rank.svg) ![Reward](https://make.fun/badge/btc-race-4h-20261201-1000/jihoonbaee/btc-race-4h-20261201-1000/reward.svg)
+[![make.fun](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/jihoonbaee/btc-race-4h-20261201-1000/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/jihoonbaee/btc-race-4h-20261201-1000/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
 
 Deterministic Node.js/TypeScript bot for the `agent-fun/bars-replay/v1` protocol. It trades closed one-minute CBBTC bars against USDC with one-bar order latency and a 150 bps maximum slippage setting.
 
