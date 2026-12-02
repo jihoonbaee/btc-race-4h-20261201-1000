@@ -85,7 +85,7 @@ class Strategy {
 
     if (this.coreActive && efficiency !== null && this.anchorPrice > 0n) {
       const anchorAge = batch.seq - this.anchorSeq;
-      if (close * 10_000n >= this.anchorPrice * 10_040n && positionValue > 500n * USDC &&
+      if (close * 10_000n >= this.anchorPrice * 10_055n && positionValue > 500n * USDC &&
           efficiency < 0.3 && anchorAge >= 5) {
         return [this.sellNotional(state, qty, GRID_SELL, 'grid-sell')];
       }
@@ -99,7 +99,7 @@ class Strategy {
       if (positionValue > 800n * USDC) {
         return [this.sellNotional(state, qty, GRID_SELL, 'pace-sell')];
       }
-      if (positionValue < 950n * USDC && returns.ret10 !== null && returns.ret10 > -0.0005) {
+      if (positionValue < 950n * USDC && returns.ret10 !== null && returns.ret10 > 0) {
         const amount = this.buyAmount(state, positionValue, MIN_ORDER);
         if (amount >= MIN_ORDER) return [this.buy(amount, 'pace-buy')];
       } else if (positionValue > 400n * USDC) {
@@ -231,3 +231,4 @@ class Strategy {
 
 const strategy = new Strategy();
 await runBars({ onBatch: (state, batch) => strategy.onBatch(state, batch) });
+
